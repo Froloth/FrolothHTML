@@ -1,12 +1,8 @@
 # OozooHTML
 
-A zero-dependency, pure Swift HTML5 parser, CSS selector engine, Readability article extractor, and HTML-to-Markdown converter.
+A pure Swift HTML5 parser, CSS selector engine, Readability article extractor, and HTML-to-Markdown converter built on Foundation only (no WebKit, libxml2, or JavaScript runtime).
 
-- **Zero external dependencies**: built on Foundation only — no WebKit, libxml2, or JavaScript runtime required.
-- **Full HTML5 pipeline**: WHATWG tokenizer and tree builder (`HTMLParser`), DOM traversal and CSS selectors (`querySelector` / `querySelectorAll`), Mozilla Readability 0.6.0 port (`Readability`), and Turndown 7.2.5 + GFM converter (`HTMLMarkdownConverter`).
-- **Apple platforms**: iOS 16+ / macOS 13+, Swift 6.2.
-- **Tested**: 40 tests, including the 128-page Mozilla Readability corpus, html5lib tokenizer fixtures, and WPT tree-construction fixtures.
-- **MIT licensed** (with Apache-2.0 and MIT upstream notices for ported components).
+It implements a WHATWG tokenizer and tree builder (`HTMLParser`), DOM traversal and CSS selectors (`querySelector` / `querySelectorAll`), a port of Mozilla Readability 0.6.0 (`Readability`), and a Turndown 7.2.5 + GFM converter (`HTMLMarkdownConverter`). Targets iOS 16+ and macOS 13+ with Swift 6.2. The test suite has 40 tests covering the 128-page Mozilla Readability corpus, html5lib tokenizer fixtures, and WPT tree-construction fixtures.
 
 ## Installation
 
@@ -59,8 +55,8 @@ swift test
 
 ## Related
 
-- [OozooMarkdown](https://github.com/oozoofrog/OozooMarkdown) — Modular Swift libraries for GFM, LaTeX, code syntax, Mermaid, and document images.
-- [OozooReader](https://github.com/oozoofrog/OozooReader) — Read-only `WKWebView` and native TextKit 2 / CoreText readers built on `OozooMarkdown`.
+- [OozooMarkdown](https://github.com/oozoofrog/OozooMarkdown): Modular Swift libraries for GFM, LaTeX, code syntax, Mermaid, and document images.
+- [OozooReader](https://github.com/oozoofrog/OozooReader): Read-only `WKWebView` and native TextKit 2 / CoreText readers built on `OozooMarkdown`.
 - [Devlog: Building Ribbonpage in 12 Days](https://oozoofrog.dev/blog/ribbonpage-12-day-devlog-en/)
 
 ## License
