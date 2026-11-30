@@ -1,8 +1,8 @@
 # OozooHTML
 
-A pure Swift HTML5 parser, CSS selector engine, Readability article extractor, and HTML-to-Markdown converter built on Foundation only (no WebKit, libxml2, or JavaScript runtime).
+OozooHTML is a pure Swift HTML5 parser, CSS selector engine, Readability article extractor, and HTML-to-Markdown converter built on Foundation without WebKit, libxml2, or a JavaScript runtime.
 
-It implements a WHATWG tokenizer and tree builder (`HTMLParser`), DOM traversal and CSS selectors (`querySelector` / `querySelectorAll`), a port of Mozilla Readability 0.6.0 (`Readability`), and a Turndown 7.2.5 + GFM converter (`HTMLMarkdownConverter`). Targets iOS 16+ and macOS 13+ with Swift 6.2. The test suite has 40 tests covering the 128-page Mozilla Readability corpus, html5lib tokenizer fixtures, and WPT tree-construction fixtures.
+The library includes `HTMLParser` for WHATWG tokenization and tree construction, `querySelector` and `querySelectorAll` for DOM traversal and CSS selectors, `Readability` as a port of Mozilla Readability 0.6.0, and `HTMLMarkdownConverter` as a port of Turndown 7.2.5 with GFM support. It targets iOS 16+ and macOS 13+ with Swift 6.2. The test suite runs 40 tests across the 128-page Mozilla Readability corpus, html5lib tokenizer fixtures, and WPT tree-construction fixtures.
 
 ## Installation
 
@@ -22,7 +22,7 @@ targets: [
 ]
 ```
 
-## Quick Start
+## Quick start
 
 ```swift
 import Foundation
@@ -43,7 +43,7 @@ if Readability.isProbablyReaderable(document),
 }
 ```
 
-> **Note**: `Readability.parse(_:url:options:)` mutates the passed `HTMLNode` document tree (matching `Readability.js`). For preprocessed HTML with math or footnote annotations, pass the same `notationAttribute` during normalization and conversion (default: `data-oozoo-math-notation`).
+`Readability.parse(_:url:options:)` mutates the passed `HTMLNode` document tree to match `Readability.js`. For preprocessed HTML with math or footnote annotations, pass the same `notationAttribute` during normalization and conversion. The default attribute name is `data-oozoo-math-notation`.
 
 ## Testing
 
@@ -55,15 +55,15 @@ swift test
 
 ## Related
 
-- [OozooMarkdown](https://github.com/oozoofrog/OozooMarkdown): Modular Swift libraries for GFM, LaTeX, code syntax, Mermaid, and document images.
-- [OozooReader](https://github.com/oozoofrog/OozooReader): Read-only `WKWebView` and native TextKit 2 / CoreText readers built on `OozooMarkdown`.
+- [OozooMarkdown](https://github.com/oozoofrog/OozooMarkdown) provides Swift libraries for GFM, LaTeX, code syntax, Mermaid, and document images.
+- [OozooReader](https://github.com/oozoofrog/OozooReader) provides read-only `WKWebView` and native TextKit 2 and CoreText readers built on `OozooMarkdown`.
 - [Devlog: Building Ribbonpage in 12 Days](https://oozoofrog.dev/blog/ribbonpage-12-day-devlog-en/)
 
 ## License
 
 MIT. See [LICENSE](LICENSE).
 
-Ported upstream components carry their respective notices in [THIRD_PARTY.md](THIRD_PARTY.md) and `THIRD_PARTY_LICENSES/`:
-- Mozilla Readability 0.6.0 (Apache-2.0)
-- Turndown 7.2.5 and `turndown-plugin-gfm` 1.0.2 (MIT)
-- WHATWG HTML named character references (CC BY 4.0)
+Ported upstream components carry their notices in [THIRD_PARTY.md](THIRD_PARTY.md) and `THIRD_PARTY_LICENSES/`:
+- Mozilla Readability 0.6.0, Apache-2.0
+- Turndown 7.2.5 and `turndown-plugin-gfm` 1.0.2, MIT
+- WHATWG HTML named character references, CC BY 4.0
