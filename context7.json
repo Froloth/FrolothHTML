@@ -1,5 +1,7 @@
 {
   "$schema": "https://context7.com/schema/context7.json",
+  "url": "https://context7.com/froloth/frolothhtml",
+  "public_key": "pk_BAsNWGfvnx5marATUDX4J",
   "projectTitle": "FrolothHTML",
   "description": "Pure Swift HTML5 parser, CSS selector engine, Mozilla Readability 0.6.0 article extractor, and Turndown 7.2.5 HTML-to-Markdown converter built on Foundation without WebKit, libxml2, or a JavaScript runtime.",
   "folders": [],
