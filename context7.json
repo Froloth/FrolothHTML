@@ -1,8 +1,6 @@
 {
   "$schema": "https://context7.com/schema/context7.json",
-  "url": "https://context7.com/oozoofrog/oozoohtml",
-  "public_key": "pk_BAsNWGfvnx5marATUDX4J",
-  "projectTitle": "OozooHTML",
+  "projectTitle": "FrolothHTML",
   "description": "Pure Swift HTML5 parser, CSS selector engine, Mozilla Readability 0.6.0 article extractor, and Turndown 7.2.5 HTML-to-Markdown converter built on Foundation without WebKit, libxml2, or a JavaScript runtime.",
   "folders": [],
   "excludeFolders": [
@@ -22,7 +20,7 @@
   "rules": [
     "HTMLNode is a non-Sendable reference class; keep parsing and DOM transforms on one actor/task or extract Markdown/strings before crossing concurrency boundaries.",
     "Readability.parse(_:url:options:) mutates the passed HTMLNode tree in place; call deepCopy() or re-parse HTML if the original DOM must remain intact.",
-    "Preserve notationAttribute (default data-oozoo-math-notation) consistently across preprocessing and conversion.",
+    "Preserve notationAttribute (default data-froloth-math-notation) consistently across preprocessing and conversion.",
     "Pure Foundation implementation with zero WebKit, libxml2, or JS runtime dependencies; targets iOS 16+ / macOS 13+ with Swift 6.2.",
     "querySelector, querySelectorAll, matches, and closest support :is, :has, :nth-child, and :scope only; other pseudo-classes or pseudo-elements throw HTMLSelectorError.unsupported."
   ]

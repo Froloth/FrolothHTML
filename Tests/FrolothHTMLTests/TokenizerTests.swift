@@ -1,5 +1,5 @@
 import Foundation
-import OozooHTML
+import FrolothHTML
 import Testing
 
 /// AC-22.4: the html5lib tokenizer tests in `html5lib-tokenizer/`.

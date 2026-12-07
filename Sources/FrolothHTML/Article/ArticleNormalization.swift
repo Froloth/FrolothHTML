@@ -3,7 +3,7 @@ import Foundation
 // Normalize article content before extraction. The converter applies equivalent rules to its own copy.
 extension HTMLNode {
     /// HTML attribute shared by math and footnote normalization and Markdown conversion.
-    public static let defaultNotationAttribute = "data-oozoo-math-notation"
+    public static let defaultNotationAttribute = "data-froloth-math-notation"
 
     // MARK: Math
 

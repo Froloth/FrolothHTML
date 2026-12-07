@@ -1,5 +1,5 @@
 import Foundation
-import OozooHTML
+import FrolothHTML
 import Testing
 
 struct SelectorTests {

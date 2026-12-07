@@ -1,22 +1,22 @@
-# OozooHTML AI Reference
+# FrolothHTML AI Reference
 
 Pure Swift HTML5 parser, CSS selector engine, Readability article extractor, and HTML-to-Markdown converter built solely on Foundation. No WebKit, libxml2, or JavaScript runtime dependencies.
 
 - Swift tools version: `6.2`
 - Platforms: `.iOS(.v16)`, `.macOS(.v13)`
-- Product / module name: `OozooHTML`
+- Product / module name: `FrolothHTML`
 
 ## Installation
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/oozoofrog/OozooHTML.git", from: "0.1.0")
+    .package(url: "https://github.com/Froloth/FrolothHTML.git", from: "0.2.0")
 ],
 targets: [
     .target(
         name: "YourTarget",
         dependencies: [
-            .product(name: "OozooHTML", package: "OozooHTML")
+            .product(name: "FrolothHTML", package: "FrolothHTML")
         ]
     )
 ]
@@ -276,7 +276,7 @@ Mutation semantics:
 
 ```swift
 extension HTMLNode {
-    public static let defaultNotationAttribute = "data-oozoo-math-notation"
+    public static let defaultNotationAttribute = "data-froloth-math-notation"
 
     public func normalizeMath(notationAttribute: String = HTMLNode.defaultNotationAttribute)
     public func normalizeMath(in elements: [HTMLNode], notationAttribute: String = HTMLNode.defaultNotationAttribute)
@@ -362,13 +362,13 @@ public struct WebURL: Sendable {
 
 ```swift
 import Foundation
-import OozooHTML
+import FrolothHTML
 
 let html = """
 <!doctype html>
 <html><body>
   <article class="post">
-    <h1>Hello OozooHTML</h1>
+    <h1>Hello FrolothHTML</h1>
     <p>Visit <a href="/docs">docs</a> for <strong>details</strong>.</p>
   </article>
 </body></html>
@@ -388,7 +388,7 @@ if let article = try doc.querySelector("article.post") {
 
 ```swift
 import Foundation
-import OozooHTML
+import FrolothHTML
 
 func extractArticle(from html: String, url: URL) throws -> (title: String, markdown: String)? {
     let original = HTMLParser.parse(html)
@@ -407,7 +407,7 @@ func extractArticle(from html: String, url: URL) throws -> (title: String, markd
 
 ```swift
 import Foundation
-import OozooHTML
+import FrolothHTML
 
 struct ExtractedMarkdown: Sendable {
     let markdown: String
@@ -425,7 +425,7 @@ func convertInBackground(html: String, baseURL: URL) async -> ExtractedMarkdown 
             }
             let result = HTMLMarkdownConverter.convert(
                 body,
-                imageMarker: "oozoo-img-",
+                imageMarker: "froloth-img-",
                 centersTableColumns: true,
                 notationAttribute: attr
             )
@@ -439,7 +439,7 @@ func convertInBackground(html: String, baseURL: URL) async -> ExtractedMarkdown 
 ### 4. Fragment Parsing and Tokenization
 
 ```swift
-import OozooHTML
+import FrolothHTML
 
 let nodes = HTMLParser.parseFragment(
     "<tr><td>Cell</td></tr>",

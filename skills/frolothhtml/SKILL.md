@@ -1,11 +1,11 @@
 ---
-name: oozoohtml
-description: Use when integrating or troubleshooting the OozooHTML Swift package for pure-Swift HTML5 parsing, CSS selector queries, Mozilla Readability article extraction, DOM normalization, or Turndown/GFM HTML-to-Markdown conversion on iOS 16+ or macOS 13+ with Swift 6.2. Do not use for WebKit/WKWebView rendering or Markdown-to-HTML rendering.
+name: frolothhtml
+description: Use when integrating or troubleshooting the FrolothHTML Swift package for pure-Swift HTML5 parsing, CSS selector queries, Mozilla Readability article extraction, DOM normalization, or Turndown/GFM HTML-to-Markdown conversion on iOS 16+ or macOS 13+ with Swift 6.2. Do not use for WebKit/WKWebView rendering or Markdown-to-HTML rendering.
 ---
 
-# OozooHTML Integration Skill
+# FrolothHTML Integration Skill
 
-Pure Foundation Swift 6.2 library (`from: "0.1.0"`, iOS 16+ / macOS 13+) with zero WebKit, libxml2, or JavaScript runtime dependencies.
+Pure Foundation Swift 6.2 library (`from: "0.2.0"`, iOS 16+ / macOS 13+) with zero WebKit, libxml2, or JavaScript runtime dependencies.
 
 ## References
 
@@ -22,7 +22,7 @@ Pure Foundation Swift 6.2 library (`from: "0.1.0"`, iOS 16+ / macOS 13+) with ze
    - `Readability.parse(_:url:options:)` mutates the passed `HTMLNode` tree in place (matching `Readability.js`). Call `document.deepCopy()` or re-parse the HTML string if you still need the original DOM.
    - Handle typed `ReadabilityError.tooManyElements(Int)` when `maxElemsToParse > 0`.
 3. **Keep `notationAttribute` consistent**
-   - Default attribute is `HTMLNode.defaultNotationAttribute` (`"data-oozoo-math-notation"`).
+   - Default attribute is `HTMLNode.defaultNotationAttribute` (`"data-froloth-math-notation"`).
    - If you run `normalizeMath(notationAttribute:)` or `normalizeFootnotes(base:notationAttribute:)` with a custom lowercase attribute name, pass the exact same `notationAttribute` to `HTMLMarkdownConverter.convert`.
 4. **Understand `HTMLMarkdownConverter` options**
    - `convert(_ root: HTMLNode, ...)` converts the **children** of `root` and leaves the caller's `HTMLNode` tree unchanged.

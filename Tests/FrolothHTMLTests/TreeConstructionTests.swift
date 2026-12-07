@@ -1,5 +1,5 @@
 import Foundation
-import OozooHTML
+import FrolothHTML
 import Testing
 
 /// AC-22.5: the WPT tree construction tests in `wpt-tree-construction/`.

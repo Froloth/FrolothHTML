@@ -1,6 +1,6 @@
 import CryptoKit
 import Foundation
-import OozooHTML
+import FrolothHTML
 import Testing
 
 /// Mozilla Readability 0.6.0 `test/test-pages` (see `THIRD_PARTY.md`) and the upstream runner

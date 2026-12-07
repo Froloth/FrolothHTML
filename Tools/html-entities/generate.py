@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate Sources/OozooHTML/HTMLEntities.swift from the WHATWG entities.json.
+"""Generate Sources/FrolothHTML/HTMLEntities.swift from the WHATWG entities.json.
 
 Usage: generate.py <entities.json> <output.swift>
 Download the input from https://html.spec.whatwg.org/entities.json.

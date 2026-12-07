@@ -1,5 +1,5 @@
 import Foundation
-import OozooHTML
+import FrolothHTML
 import Testing
 
 /// Checks of the Readability port beyond the frozen AC-21.3 and AC-21.4 tests: each option of

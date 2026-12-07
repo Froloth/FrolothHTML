@@ -1,5 +1,5 @@
 import Foundation
-import OozooHTML
+import FrolothHTML
 import Testing
 
 /// The comparison of spec AC-21.3, which AC-21.4 also uses.

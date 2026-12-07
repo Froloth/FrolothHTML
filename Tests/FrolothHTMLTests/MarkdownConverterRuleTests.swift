@@ -1,5 +1,5 @@
 import Foundation
-import OozooHTML
+import FrolothHTML
 import Testing
 
 /// A focused converter case. The expected values come from the production bundle in WebKit
@@ -152,8 +152,8 @@ enum RuleCases {
         RuleCase(
             "notation",
             html: #"""
-            <p>a<span data-oozoo-math-notation="inline">x^2</span> b<span data-oozoo-math-notation="1">[1]</span></p>
-            <span data-oozoo-math-notation="display">\sum_i x</span><div data-oozoo-math-notation="note-1">
+            <p>a<span data-froloth-math-notation="inline">x^2</span> b<span data-froloth-math-notation="1">[1]</span></p>
+            <span data-froloth-math-notation="display">\sum_i x</span><div data-froloth-math-notation="note-1">
             <p>Line one</p><p>Line two</p></div>
             """#,
             markdown: "a$x^2$ b[^1]\n\n$$\n\\sum_i x\n$$\n\n[^1]: Line one\n    \n    Line two",

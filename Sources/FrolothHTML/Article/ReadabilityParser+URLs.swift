@@ -1,7 +1,7 @@
 // This file is part of the Swift port of Mozilla Readability 0.6.0 (https://github.com/mozilla/readability,
 // tag 0.6.0, commit 04fd32f72b448c12b02ba6c40928b67e510bac49), plan N5 and ADR-0004.
 // Changes: `_fixRelativeUris` of `Readability.js` resolves URLs with `WebURL`, the WHATWG URL parser of
-// `OozooHTML` that the Markdown converter uses, instead of `new URL(uri, baseURI)`. The `srcset` rewrite
+// `FrolothHTML` that the Markdown converter uses, instead of `new URL(uri, baseURI)`. The `srcset` rewrite
 // is a hand-written matcher for `srcsetUrl`, with the backtracking order of the regular expression.
 //
 // Readability is

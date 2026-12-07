@@ -1,20 +1,20 @@
-# OozooHTML
+# FrolothHTML
 
 > Pure Swift HTML5 parser, CSS selector engine, Mozilla Readability 0.6.0 article extractor, and Turndown 7.2.5 + GFM HTML-to-Markdown converter built on Foundation with zero WebKit, libxml2, or JavaScript runtime dependencies.
 
-- Platforms: iOS 16+, macOS 13+, Swift 6.2 (`from: "0.1.0"`).
+- Platforms: iOS 16+, macOS 13+, Swift 6.2 (`from: "0.2.0"`).
 - `HTMLNode` is a non-`Sendable` reference class; keep DOM work within a single actor/task and pass `Sendable` outputs (`HTMLMarkdownResult`, `String`, `WebURL`) across concurrency boundaries.
 - `Readability.parse(_:url:options:)` mutates the passed `HTMLNode` tree in place; call `deepCopy()` or re-parse HTML if the original DOM must stay intact.
-- Use the same lowercase `notationAttribute` (default `"data-oozoo-math-notation"`) across normalization (`normalizeMath`, `normalizeFootnotes`) and `HTMLMarkdownConverter.convert`.
+- Use the same lowercase `notationAttribute` (default `"data-froloth-math-notation"`) across normalization (`normalizeMath`, `normalizeFootnotes`) and `HTMLMarkdownConverter.convert`.
 
 ## Documentation
 
 - [AI Reference](docs/ai-reference.md): Complete public API signatures, concurrency rules, CSS selector support matrix, normalization details, and runnable Swift examples.
 - [README](README.md): Package overview, SwiftPM installation snippet, quick start, and related libraries.
-- [Agent Skill](skills/oozoohtml/SKILL.md): Concise usage checklist and guardrails for AI coding agents integrating OozooHTML.
+- [Agent Skill](skills/frolothhtml/SKILL.md): Concise usage checklist and guardrails for AI coding agents integrating FrolothHTML.
 
 ## Optional
 
 - [Contributor Guide](AGENTS.md): Build/test commands, repository layout, and upstream corpus constraints.
 - [Third-Party Notices](THIRD_PARTY.md): Attribution and licenses for Mozilla Readability 0.6.0, Turndown 7.2.5, `turndown-plugin-gfm` 1.0.2, and WHATWG named character references.
-- [License](LICENSE): MIT license for OozooHTML.
+- [License](LICENSE): MIT license for FrolothHTML.

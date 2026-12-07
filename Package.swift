@@ -2,14 +2,14 @@
 import PackageDescription
 
 let package = Package(
-    name: "OozooHTML",
+    name: "FrolothHTML",
     platforms: [.iOS(.v16), .macOS(.v13)],
-    products: [.library(name: "OozooHTML", targets: ["OozooHTML"])],
+    products: [.library(name: "FrolothHTML", targets: ["FrolothHTML"])],
     targets: [
-        .target(name: "OozooHTML"),
+        .target(name: "FrolothHTML"),
         .testTarget(
-            name: "OozooHTMLTests",
-            dependencies: ["OozooHTML"],
+            name: "FrolothHTMLTests",
+            dependencies: ["FrolothHTML"],
             resources: [
                 .copy("html5lib-tokenizer"), .copy("wpt-tree-construction"), .copy("readability-test-pages")
             ]

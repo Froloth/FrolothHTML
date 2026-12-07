@@ -1,6 +1,6 @@
 # Third-party test data
 
-Paths in the fixture table are relative to `Tests/OozooHTMLTests/`.
+Paths in the fixture table are relative to `Tests/FrolothHTMLTests/`.
 
 | Folder | Source | Commit | License |
 |---|---|---|---|
@@ -18,7 +18,7 @@ checks it. It was made on 2026-11-27 from the tag tarball with `shasum -a 256` i
 
 ## Ported source
 
-`Sources/OozooHTML/Article/` is a Swift port of Mozilla Readability 0.6.0
+`Sources/FrolothHTML/Article/` is a Swift port of Mozilla Readability 0.6.0
 (https://github.com/mozilla/readability, tag `0.6.0`, commit `04fd32f72b448c12b02ba6c40928b67e510bac49`):
 `Readability.js` and `Readability-readerable.js`. Copyright (c) 2010 Arc90 Inc, licensed under the Apache License,
 Version 2.0. The license text is `THIRD_PARTY_LICENSES/Readability-LICENSE.txt`, a copy of `LICENSE.md` of the repository at that
@@ -27,17 +27,17 @@ tag. The upstream repository has no `NOTICE` file, so there is none to carry ove
 Each ported file keeps the copyright and license notice in its header and states its changes there, as Apache
 License section 4 requires. The files are `Readability.swift`, `ReadabilityParser*.swift`, `ReadabilityPatterns.swift`,
 `ReadabilityText.swift`, `ReadabilityJSON.swift`, `ReadabilityInlineStyle.swift`, and `ReadabilityReaderable.swift`.
-The changes common to all files: the code works on the `HTMLNode` tree of `OozooHTML` instead of a browser DOM;
+The changes common to all files: the code works on the `HTMLNode` tree of `FrolothHTML` instead of a browser DOM;
 regular expressions became hand-written matchers; walks over the tree use an explicit stack; and the text lengths,
 link density, and element counts that the original recomputes for each candidate are cached per subtree.
 `ReadabilityPortTests.swift` checks the options and the limits of the port with values from Readability.js 0.6.0.
 
-The converter in `Sources/OozooHTML/Markdown/` ports Turndown 7.2.5 and turndown-plugin-gfm 1.0.2 to Swift.
+The converter in `Sources/FrolothHTML/Markdown/` ports Turndown 7.2.5 and turndown-plugin-gfm 1.0.2 to Swift.
 Their MIT license notices are in [Turndown-LICENSE.txt](THIRD_PARTY_LICENSES/Turndown-LICENSE.txt)
 and [turndown-plugin-gfm-LICENSE.txt](THIRD_PARTY_LICENSES/turndown-plugin-gfm-LICENSE.txt).
 
 ## HTML entity data
 
-`Sources/OozooHTML/HTMLEntities.swift` contains a generated representation of the named character references
+`Sources/FrolothHTML/HTMLEntities.swift` contains a generated representation of the named character references
 in the [WHATWG HTML Living Standard](https://html.spec.whatwg.org/entities.json).
 The source data is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).

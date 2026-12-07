@@ -1,7 +1,7 @@
 // This file is part of the Swift port of Mozilla Readability 0.6.0 (https://github.com/mozilla/readability,
 // tag 0.6.0, commit 04fd32f72b448c12b02ba6c40928b67e510bac49), plan N5 and ADR-0004.
 // Changes: the `Readability` object of `Readability.js` became the class `ReadabilityParser`, which works on
-// the `HTMLNode` tree of `OozooHTML`. The expandos of the original (`readability` scores and
+// the `HTMLNode` tree of `FrolothHTML`. The expandos of the original (`readability` scores and
 // `_readabilityDataTable`) are tables keyed by node. The methods of the original are spread over the
 // extensions `ReadabilityParser+*.swift`. Where the original calls the DOM, the helpers of
 // `ReadabilityParser+DOM.swift` give the same result without recursion.

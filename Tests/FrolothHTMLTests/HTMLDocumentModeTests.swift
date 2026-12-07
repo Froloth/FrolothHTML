@@ -1,4 +1,4 @@
-@testable import OozooHTML
+@testable import FrolothHTML
 import Testing
 
 /// The document mode of input without a DOCTYPE (`HTMLParseOptions.documentMode`).

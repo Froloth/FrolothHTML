@@ -1,4 +1,4 @@
-import OozooHTML
+import FrolothHTML
 
 /// A text form of a tree: kinds, names, attributes, data, and template contents.
 enum TreeSnapshot {
